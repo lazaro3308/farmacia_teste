@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Farmácia Vida+</h1>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+
+    <div class="dropdown">
+      <span class="dropdown-btn">Ajuda ▾</span>
+      <div class="dropdown-menu">
+        <a href="contato.html">Contato</a>
+        <a href="suporte.html">Suporte</a>>
+      </div>
+    </div>
+
+    <a href="carrinho.html">Carrinho (<span class="cart-counter">0</span>)</a>
+    <div id="auth-area"></div>
+  </nav>
+</header>
+
+<div class="form">
+  <h2>Seu Carrinho</h2>
+
+  <div id="cart"></div>
+  <h3 id="total">Total: R$ 0,00</h3>
+
+  <button class="btn" onclick="finalizarCompra()">
+    Finalizar Compra
+  </button>
+
+  <button class="btn" style="margin-top:10px; background:#ccc; color:#000"
+    onclick="clearCart()">
+    Esvaziar Carrinho
+  </button>
+</div>
+
+<footer>
+  <p>© 2026 Farmácia Vida+</p>
+</footer>
+
+<script src="script.js"></script>
+<script>renderCart()</script>
+</body>
+</html>

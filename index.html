@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Farmácia Vida+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Farmácia Vida+</h1>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+
+    <div class="dropdown">
+      <span class="dropdown-btn">Ajuda ▾</span>
+      <div class="dropdown-menu">
+        <a href="contato.html">Contato</a>
+        <a href="suporte.html">Suporte</a>
+      </div>
+    </div>
+
+    <a href="carrinho.html">Carrinho (<span class="cart-counter">0</span>)</a>
+    <div id="auth-area"></div>
+  </nav>
+</header>
+
+<section class="banner">
+  <div class="banner-text">
+    <h2>Cuidando da sua saúde</h2>
+    <p>Medicamentos e bem-estar em um só lugar</p>
+    <a href="produtos.html" class="btn">Ver Produtos</a>
+  </div>
+  <img src="https://cdn-icons-png.flaticon.com/512/2966/2966487.png">
+</section>
+
+<section class="promocao">
+  <h2>🔥 Promoção da Semana</h2>
+  <div class="promo-card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3022/3022843.png">
+    <div>
+      <h3>Paracetamol 750mg</h3>
+      <p class="preco">R$ 8,90</p>
+      <button class="btn"
+        onclick="addCart('Paracetamol 750mg', 8.90, this.parentElement.previousElementSibling.src)">
+        Adicionar
+      </button>
+    </div>
+   
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Farmácia Vida+</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

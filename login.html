@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Farmácia Vida+</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+    
+        <div class="dropdown">
+        <span class="dropdown-btn">Ajuda ▾</span>
+        <div class="dropdown-menu">
+            <a href="contato.html">Contato</a>
+            <a href="suporte.html">Suporte</a>
+        </div>
+        </div>
+    
+        <a href="carrinho.html">Carrinho (<span class="cart-counter">0</span>)</a>
+        <div id="auth-area"></div>
+</header>
+
+<div class="form">
+  <h2>Login</h2>
+  <input id="user" placeholder="Usuário (mín. 4)">
+  <input id="pass" type="password" placeholder="Senha (mín. 6)">
+  <button class="btn" onclick="login()">Entrar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
